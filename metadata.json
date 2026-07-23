@@ -1,0 +1,6 @@
+{
+  "name": "Academic Expert",
+  "description": "Plataforma de consultoría educativa y excelencia docente liderada por Lilia Nicte-Haa Rosales Pérez",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
